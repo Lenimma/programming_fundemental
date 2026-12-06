@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Allow directories
+!*/
+
+# Allow C/C++ source and header files everywhere
+!**/*.c
+!**/*.cpp
+!**/*.h
